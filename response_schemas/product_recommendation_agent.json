@@ -1,0 +1,16 @@
+{
+  "agent_name": "Product Recommendation Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "response": "string - The main text response to the customer",
+    "recommendations": "array of objects - List of product recommendations",
+    "recommendations[].product_name": "string",
+    "recommendations[].description": "string",
+    "recommendations[].key_features": "array of strings",
+    "recommendations[].price": "string",
+    "recommendations[].recommendation_tag": "string",
+    "has_recommendations": "boolean"
+  }
+}
